@@ -36,6 +36,18 @@ const searchIndex = [
     category: "Members",
     keywords: "primal member twitch youtube primalcatlive primalcacat creator streamer smp player content primalcat"
   },
+  {
+    title: "About ZeppsTV",
+    url: "https://ajzoomer.github.io/BettaCraft-SMP/about-will.html",
+    category: "Members",
+    keywords: "zepps will twitch youtube zeppstv creator streamer smp player content",
+  },
+  {
+    title: "About CW",
+    url: "https://ajzoomer.github.io/BettaCraft-SMP/about-cw.html",
+    category: "Members",
+    keywords: "cw will twitch youtube zeppstv creator streamer smp player content",
+  },
 
   // =========================
   // DOWNLOADS
