@@ -46,9 +46,8 @@ const searchIndex = [
     title: "About CW",
     url: "https://ajzoomer.github.io/BettaCraft-SMP/about-cw.html",
     category: "Members",
-    keywords: "cw will twitch youtube zeppstv creator streamer smp player content",
+    keywords: "cw twitch youtube creator streamer smp player content",
   },
-
   // =========================
   // DOWNLOADS
   // =========================

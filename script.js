@@ -1,4 +1,4 @@
-const SITE_VERSION = "V26.3.5";
+const SITE_VERSION = "V26.3.7";
 
 window.onload = () => {
   let slideIndex = 0;
