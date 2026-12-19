@@ -85,12 +85,6 @@ const searchIndex = [
     category: "Events",
     keywords: "events competitions minigames community activities bettacraft smp event list schedule stream events"
   },
-  {
-    title: "NYE Stream Event",
-    url: "https://ajzoomer.github.io/BettaCraft-SMP/events.html",
-    category: "Events",
-    keywords: "nye new year countdown stream event celebration holiday special nye stream party live event"
-  },
 
   // =========================
   // FAQ
